@@ -1,0 +1,15 @@
+/target/
+
+# Environment and local secrets
+.env
+.env.*
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Forge generated artifacts (tracked selectively if desired)
+.forge/ingested/
+forge-output/

@@ -1,0 +1,25 @@
+[package]
+name = "forge-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "CLI binary for the Forge specification compiler"
+
+[[bin]]
+name = "forge"
+path = "src/main.rs"
+
+[dependencies]
+forge-core = { workspace = true }
+forge-provider = { workspace = true }
+forge-ingest = { workspace = true }
+forge-extract = { workspace = true }
+forge-compile = { workspace = true }
+forge-diff = { workspace = true }
+clap = { workspace = true }
+tokio = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+serde_json = { workspace = true }
+serde_yaml = { workspace = true }

@@ -1,0 +1,16 @@
+[package]
+name = "forge-extract"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rule extraction pipeline for Forge"
+
+[dependencies]
+forge-core = { workspace = true }
+forge-provider = { workspace = true }
+forge-ingest = { workspace = true }
+thiserror = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }

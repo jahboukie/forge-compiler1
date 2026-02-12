@@ -1,0 +1,60 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/forge-cli",
+    "crates/forge-core",
+    "crates/forge-ingest",
+    "crates/forge-provider",
+    "crates/forge-extract",
+    "crates/forge-compile",
+    "crates/forge-diff",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+authors = ["Forge Contributors"]
+
+[workspace.dependencies]
+# Serialization
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml = "0.9"
+
+# Async
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.12", features = ["json", "rustls-tls"], default-features = false }
+
+# CLI
+clap = { version = "4", features = ["derive", "env"] }
+
+# Error handling
+thiserror = "2"
+anyhow = "1"
+
+# Date/time & IDs
+chrono = { version = "0.4", features = ["serde"] }
+uuid = { version = "1", features = ["v4", "serde"] }
+
+# Logging
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# Document parsing
+pulldown-cmark = "0.12"
+sha2 = "0.10"
+
+# Templating
+minijinja = { version = "2", features = ["loader"] }
+
+# Testing
+insta = { version = "1", features = ["yaml"] }
+
+# Internal crates
+forge-core = { path = "crates/forge-core" }
+forge-ingest = { path = "crates/forge-ingest" }
+forge-provider = { path = "crates/forge-provider" }
+forge-extract = { path = "crates/forge-extract" }
+forge-compile = { path = "crates/forge-compile" }
+forge-diff = { path = "crates/forge-diff" }

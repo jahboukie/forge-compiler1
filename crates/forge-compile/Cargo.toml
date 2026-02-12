@@ -1,0 +1,13 @@
+[package]
+name = "forge-compile"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Compilation backends for Forge (JSON Schema, Jest, checklists, etc.)"
+
+[dependencies]
+forge-core = { workspace = true }
+thiserror = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+minijinja = { workspace = true }

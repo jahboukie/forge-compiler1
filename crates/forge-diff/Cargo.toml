@@ -1,0 +1,12 @@
+[package]
+name = "forge-diff"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Semantic specification diff engine for Forge"
+
+[dependencies]
+forge-core = { workspace = true }
+thiserror = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
